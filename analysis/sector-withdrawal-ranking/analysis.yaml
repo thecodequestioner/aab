@@ -1,0 +1,15 @@
+# Analysis configuration. Read docs/guide.md for the methods and fields.
+id: sector-withdrawal-ranking        # must equal the folder name
+title: Agriculture's share of freshwater withdrawal, latest year
+question: How large is agriculture's share of freshwater withdrawal in each country in Central and South Asia?
+version: 0.1.0
+status: draft
+themes: [water-resources]
+
+inputs:
+  datasets: [water-withdrawal-by-sector]   # every dataset this analysis reads
+
+method: ranking                     # ranking | trend | custom
+parameters:
+  dataset: water-withdrawal-by-sector
+  indicator: ER.H2O.FWAG.ZS
