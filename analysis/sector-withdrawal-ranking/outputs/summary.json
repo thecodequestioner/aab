@@ -1,0 +1,23 @@
+{
+  "method": "ranking",
+  "dataset": "water-withdrawal-by-sector",
+  "indicator": "ER.H2O.FWAG.ZS",
+  "unit": "percent of total freshwater withdrawal",
+  "n_countries": 13,
+  "highest": {
+    "country": "Afghanistan",
+    "value": 98.2,
+    "year": 2022
+  },
+  "lowest": {
+    "country": "Maldives",
+    "value": 4.5,
+    "year": 2022
+  },
+  "gap_points": 93.6,
+  "subregion_means": {
+    "Central Asia": 81.8,
+    "South Asia": 81.8
+  },
+  "without_value": []
+}

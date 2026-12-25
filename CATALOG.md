@@ -81,6 +81,16 @@ Read more: [findings](analysis/population-growth-2000-2025/README.md) · [result
 
 Read more: [findings](analysis/population-ranking-2025/README.md) · [results](analysis/population-ranking-2025/outputs/results.md) · [data behind the chart](analysis/population-ranking-2025/outputs/table.csv)
 
+### Agriculture's share of freshwater withdrawal, latest year
+
+**Question:** How large is agriculture's share of freshwater withdrawal in each country in Central and South Asia?  
+**Method:** `ranking`  
+**Status:** draft, version 0.1.0
+
+<img src="analysis/sector-withdrawal-ranking/outputs/figures/ranking_er_h2o_fwag_zs.png" alt="Horizontal bar chart of 13 countries ranked by annual freshwater withdrawals, agriculture (% of total freshwater withdrawal) in each country&#x27;s latest year, from Maldives (4.5) to Afghanistan (98.2). Bars are coloured and hatched by sub-region." width="520">
+
+Read more: [findings](analysis/sector-withdrawal-ranking/README.md) · [results](analysis/sector-withdrawal-ranking/outputs/results.md) · [data behind the chart](analysis/sector-withdrawal-ranking/outputs/table.csv)
+
 ### Drinking water access ranking, latest year
 
 **Question:** How do countries in Central and South Asia compare on the share of their population using safely managed drinking water?  
