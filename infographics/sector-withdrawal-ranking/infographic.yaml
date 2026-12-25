@@ -1,0 +1,20 @@
+# Copy this folder with: python -m aab new infographic SLUG
+id: sector-withdrawal-ranking
+title: Where does the water go? Agriculture's share of withdrawal, 2022
+question: What share of each country's freshwater withdrawal goes to agriculture?
+headline: In 2022, agriculture used more than half of freshwater withdrawal in 12 of the 13 countries; the Maldives is the exception.
+claim: no_clear_trend                # no_clear_trend | trend_found; make.py checks this
+version: 0.1.0
+status: draft
+themes: [water-resources]
+audience:
+  - Teachers
+  - Students who can read a bar chart
+  - Policy readers who want a quick view of water use by sector
+languages: [en]
+alt_text: >-
+  Bar chart of agriculture's share of freshwater withdrawal in 13 countries in 2022. Twelve countries take more than half of their withdrawal for agriculture, from Afghanistan at 98.2 percent down to Kazakhstan at 56.8 percent. The Maldives is the exception at 4.5 percent.
+
+inputs:
+  analyses: [sector-withdrawal-ranking]
+  datasets: []

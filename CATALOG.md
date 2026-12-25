@@ -53,6 +53,17 @@ Sources: [Teacher or companion notes](infographics/population-map-infographic/RE
 
 Sources: [Teacher or companion notes](infographics/population-size-map-infographic/README.md) · [Analysis: population-ranking-2025](analysis/population-ranking-2025/README.md) · [Dataset: population-central-south-asia](data/datasets/population-central-south-asia/README.md)
 
+### Where does the water go? Agriculture's share of withdrawal, 2022
+
+**Question:** What share of each country's freshwater withdrawal goes to agriculture?  
+**Answer:** In 2022, agriculture used more than half of freshwater withdrawal in 12 of the 13 countries; the Maldives is the exception.  
+**Audience:** Teachers; Students who can read a bar chart; Policy readers who want a quick view of water use by sector  
+**Status:** draft, version 0.1.0
+
+<img src="infographics/sector-withdrawal-ranking/outputs/infographic_en.png" alt="Bar chart of agriculture&#x27;s share of freshwater withdrawal in 13 countries in 2022. Twelve countries take more than half of their withdrawal for agriculture, from Afghanistan at 98.2 percent down to Kazakhstan at 56.8 percent. The Maldives is the exception at 4.5 percent." width="520">
+
+Sources: [Teacher or companion notes](infographics/sector-withdrawal-ranking/README.md) · [Analysis: sector-withdrawal-ranking](analysis/sector-withdrawal-ranking/README.md)
+
 ## Analyses
 
 ### Annual precipitation in Afghanistan, 1901-2025, trend
