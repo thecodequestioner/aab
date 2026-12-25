@@ -1,0 +1,28 @@
+# A source is one provider's data, kept unchanged in this folder. Datasets point to sources by id.
+id: aquastat-withdrawal-by-sector
+title: "FAO AQUASTAT: annual freshwater withdrawals by sector (% of total), via World Bank WDI"
+producer: Food and Agriculture Organization of the United Nations (FAO), Global Information System on Water and Agriculture (AQUASTAT)
+distributor: World Bank, World Development Indicators (WDI)
+attribution: "FAO AQUASTAT via World Bank WDI, CC BY 4.0"   # credited on every row
+url: https://data.apps.fao.org/aquastat/
+distribution_url: https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS
+licence: CC-BY-4.0
+licence_note: >-
+  Attribution to FAO is required. FAO's Statistical Database Terms of Use also apply, including the
+  restriction on using the data to promote a commercial enterprise. Check the terms before republishing.
+access:
+  type: worldbank                     # the pipeline downloads these indicators
+  countries: central_and_south_asia   # country group from aab/countries.csv
+  years:
+    start: 2000
+    end: 2022
+  indicators:
+    - code: ER.H2O.FWAG.ZS
+      name: Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)
+    - code: ER.H2O.FWIN.ZS
+      name: Annual freshwater withdrawals, industry (% of total freshwater withdrawal)
+    - code: ER.H2O.FWDM.ZS
+      name: Annual freshwater withdrawals, domestic (% of total freshwater withdrawal)
+known_issues:
+  - Afghanistan's values run from 1987 to 2022 in WDI. Other countries have gaps; check each year before use.
+  - The three shares should sum to about 100 per country-year. Check this in the dataset build.

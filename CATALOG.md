@@ -98,11 +98,13 @@ Read more: [findings](analysis/water-access-ranking/README.md) · [results](anal
 | [Annual precipitation in Afghanistan, 1901-2025](data/datasets/afghanistan-precipitation/README.md) | climate | 1 (afghanistan) | 1901-2025 | 1 | cru-ts-precipitation | draft | 0.1.0 |
 | [Drinking water access in Central and South Asia, 2000-2024](data/datasets/drinking-water-access/README.md) | water-access | 13 (central_and_south_asia) | 2000-2024 | 2 | jmp-household-water | published | 0.1.0 |
 | [Total population in Central and South Asia, 2000-2025](data/datasets/population-central-south-asia/README.md) | population | 13 (central_and_south_asia) | 2000-2025 | 1 | wdi-population | published | 0.1.0 |
+| [Freshwater withdrawal by sector in Central and South Asia, 2000-2022](data/datasets/water-withdrawal-by-sector/README.md) | water-resources | 13 (central_and_south_asia) | 2000-2022 | 3 | aquastat-withdrawal-by-sector | draft | 0.1.0 |
 
 ## Sources
 
 | Source | Producer | How the data is obtained | Licence | Known issues |
 |---|---|---|---|---|
+| [FAO AQUASTAT: annual freshwater withdrawals by sector (% of total), via World Bank WDI](data/sources/aquastat-withdrawal-by-sector/README.md) | Food and Agriculture Organization of the United Nations (FAO), Global Information System on Water and Agriculture (AQUASTAT) | Downloaded by the pipeline | CC-BY-4.0 | Afghanistan's values run from 1987 to 2022 in WDI. Other countries have gaps; check each year before use.; The three shares should sum to about 100 per country-year. Check this in the dataset build. |
 | [CCKP country-average annual precipitation, CRU TS 4.10 (Afghanistan)](data/sources/cru-ts-precipitation/README.md) | Climatic Research Unit (CRU), University of East Anglia | Downloaded by hand, then checked | CC-BY-4.0 under World Bank Dataset Terms (documented working determination) | None recorded |
 | [WHO/UNICEF Joint Monitoring Programme (JMP): household estimates of water, sanitation and hygiene, 2025 update](data/sources/jmp-household-water/README.md) | WHO and UNICEF, Joint Monitoring Programme for Water Supply, Sanitation and Hygiene | Downloaded by the pipeline | CC-BY-4.0 | None recorded |
 | [Natural Earth Admin 0 country boundaries, 1:50m and 1:110m GeoJSON](data/sources/natural-earth-countries/README.md) | Natural Earth | Downloaded by hand, then checked | Public domain | The 1:110m file does not include Maldives. The 1:50m file includes it, but the island chain may still be too small to see clearly at regional-map scale.; Boundaries are generalized cartographic references. Natural Earth depicts de facto boundaries and is not an authority on disputed borders. |
