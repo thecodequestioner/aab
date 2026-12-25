@@ -1,0 +1,4 @@
+retrieved_utc,file,source_url,sha256,bytes,note
+2026-12-25T16:12:06Z,worldbank_ER.H2O.FWAG.ZS.json,https://api.worldbank.org/v2/country/KAZ;KGZ;TJK;TKM;UZB;AFG;BGD;BTN;IND;MDV;NPL;PAK;LKA/indicator/ER.H2O.FWAG.ZS?format=json&per_page=20000&date=2000:2022,03187c374cea0d65f5448334aa69233211ebfb6e4b21b70f5eda605d298bb81b,78830,
+2026-12-25T16:15:12Z,worldbank_ER.H2O.FWIN.ZS.json,https://api.worldbank.org/v2/country/KAZ;KGZ;TJK;TKM;UZB;AFG;BGD;BTN;IND;MDV;NPL;PAK;LKA/indicator/ER.H2O.FWIN.ZS?format=json&per_page=20000&date=2000:2022,9f452c1c34563cde29d01aaf85ec5bb5b0b435f342b51803902e5a03517af9ac,78033,
+2026-12-25T16:15:13Z,worldbank_ER.H2O.FWDM.ZS.json,https://api.worldbank.org/v2/country/KAZ;KGZ;TJK;TKM;UZB;AFG;BGD;BTN;IND;MDV;NPL;PAK;LKA/indicator/ER.H2O.FWDM.ZS?format=json&per_page=20000&date=2000:2022,2bff8abfaf459be603f889fa3388f0219626fca9dfcaa49e63477add66a6e289,78030,

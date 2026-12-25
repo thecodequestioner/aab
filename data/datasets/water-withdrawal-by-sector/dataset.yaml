@@ -1,0 +1,34 @@
+# Dataset configuration. Read docs/guide.md for every field.
+id: water-withdrawal-by-sector      # must equal the folder name
+title: Freshwater withdrawal by sector in Central and South Asia, 2000-2022
+description: Share of each country's total freshwater withdrawal used by agriculture, industry and domestic users, for 13 countries in Central and South Asia, from FAO AQUASTAT via the World Bank World Development Indicators.
+version: 0.1.0                      # semantic versioning for data releases
+status: draft
+themes: [water-resources]           # must be listed in project.yaml
+tags: [water, freshwater, withdrawal, sdg-6, central-asia, south-asia]
+
+inputs:
+  sources: [aquastat-withdrawal-by-sector]   # ids of folders in data/sources/
+
+coverage:
+  countries: central_and_south_asia # country group from aab/countries.csv
+  years:
+    start: 2000
+    end: 2022
+
+indicators:
+  - code: ER.H2O.FWAG.ZS
+    name: Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)
+    unit: percent of total freshwater withdrawal
+    decimals: 2
+    source: aquastat-withdrawal-by-sector
+  - code: ER.H2O.FWIN.ZS
+    name: Annual freshwater withdrawals, industry (% of total freshwater withdrawal)
+    unit: percent of total freshwater withdrawal
+    decimals: 2
+    source: aquastat-withdrawal-by-sector
+  - code: ER.H2O.FWDM.ZS
+    name: Annual freshwater withdrawals, domestic (% of total freshwater withdrawal)
+    unit: percent of total freshwater withdrawal
+    decimals: 2
+    source: aquastat-withdrawal-by-sector
